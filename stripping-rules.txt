@@ -31,3 +31,6 @@ $removeparam=Date
 ! Retail Trackers
 $removeparam=_trkparms
 $removeparam=_trksid
+
+! Navigation & Site Parameters
+$removeparam=list
