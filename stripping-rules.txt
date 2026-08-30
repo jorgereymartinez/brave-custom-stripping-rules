@@ -33,5 +33,6 @@ $removeparam=Date
 $removeparam=_trkparms
 $removeparam=_trksid
 
-! Navigation & Site Parameters
-$removeparam=list
+! Strip playlists on YouTube only
+||youtube.com^$removeparam=list
+||youtu.be^$removeparam=list
