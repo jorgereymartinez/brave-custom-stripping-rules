@@ -1,6 +1,7 @@
 ! Title: Brave Custom Stripping Rules
 ! Description: Custom parameter stripping rules for Brave Shields and uBlock Origin
 ! Homepage: https://github.com/jorgereymartinez/brave-custom-stripping-rules
+! Expires: 6 hours
 
 ! Regex Catch-Alls
 $removeparam=/^utm_/
