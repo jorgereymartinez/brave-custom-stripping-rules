@@ -1,0 +1,33 @@
+! Title: Brave Custom Stripping Rules
+! Description: Custom parameter stripping rules for Brave Shields and uBlock Origin
+! Homepage: https://github.com/jorgereymartinez/brave-custom-stripping-rules
+
+! Regex Catch-Alls
+$removeparam=/^utm_/
+$removeparam=/^mtm_/
+$removeparam=/^matomo_/
+$removeparam=/^_ga/
+
+! Social & Ads
+$removeparam=fbclid
+$removeparam=gclid
+$removeparam=msclkid
+$removeparam=ttclid
+$removeparam=li_fat_id
+$removeparam=twclid
+
+! Email & Analytics
+$removeparam=WT.mc_id
+$removeparam=mc_cid
+$removeparam=mc_eid
+$removeparam=mkt_tok
+$removeparam=_hsenc
+$removeparam=_hsmi
+
+! Media & News Outlet Campaign Tracking
+$removeparam=Profile
+$removeparam=Date
+
+! Retail Trackers
+$removeparam=_trkparms
+$removeparam=_trksid
